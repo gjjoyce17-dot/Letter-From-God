@@ -1,0 +1,118 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "share": "Share",
+    "copy": "Copy",
+    "close": "Close",
+    "search": "Search",
+    "cancel": "Cancel",
+    "done": "Done",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "readMore": "Read More",
+    "showLess": "Show Less",
+    "loadMore": "Load More",
+    "noResults": "No results found",
+    "empty": "Empty",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All"
+  },
+  "home": {
+    "title": "Daily Devotion",
+    "subtitle": "Your Spiritual Companion",
+    "welcomeText": "Find encouragement, reflection, and hope through Scripture-based content designed to strengthen your faith journey every day.",
+    "verseOfTheDay": "Verse of the Day",
+    "features": {
+      "letter": {
+        "title": "Letter From God",
+        "description": "Receive a personalized letter of encouragement"
+      },
+      "gratitude": {
+        "title": "Gratitude Journal",
+        "description": "Reflect on God's blessings in your life"
+      },
+      "promises": {
+        "title": "Faith Commitments",
+        "description": "Make faith-based promises to God"
+      },
+      "affirmations": {
+        "title": "Affirmations",
+        "description": "Bible-based affirmations for every area of life"
+      }
+    }
+  },
+  "letter": {
+    "title": "Letter From God",
+    "subtitle": "A personal message of encouragement",
+    "enterYourName": "Enter your name",
+    "namePlaceholder": "Your name",
+    "generateNew": "Generate New Letter",
+    "saved": "Letter saved to favorites",
+    "removed": "Letter removed from favorites",
+    "copied": "Letter copied to clipboard!",
+    "shared": "Letter shared successfully",
+    "defaultName": "Beloved Child"
+  },
+  "gratitude": {
+    "title": "Gratitude Journal",
+    "subtitle": "Reflect on God's blessings",
+    "todaysPrompt": "Today's Prompt",
+    "newPrompt": "New Prompt",
+    "yourReflection": "Your Reflection",
+    "writePlaceholder": "Write your thoughts here...",
+    "saveEntry": "Save Entry",
+    "entrySaved": "Your gratitude entry has been saved.",
+    "emptyEntry": "Empty Entry",
+    "emptyEntryMessage": "Please write something before saving.",
+    "yourJournal": "Your Journal",
+    "entriesSaved": "entries saved",
+    "entry": "entry",
+    "previousEntries": "Previous Entries",
+    "searchEntries": "Search your entries...",
+    "showing": "Showing",
+    "of": "of",
+    "allLoaded": "All",
+    "entriesLoaded": "entries loaded",
+    "noEntriesFound": "No entries found",
+    "tryDifferentSearch": "Try a different search term",
+    "startWriting": "Start writing your first entry above"
+  },
+  "promises": {
+    "title": "Faith Commitments",
+    "subtitle": "Make promises to God with faith",
+    "intro": "Select faith-based commitments that resonate with your heart. Each commitment includes supporting Bible verses to guide your journey.",
+    "select": "Select",
+    "deselect": "Deselect",
+    "selected": "Selected",
+    "viewSelected": "View Selected",
+    "noPromisesSelected": "No promises selected yet",
+    "selectPromises": "Select promises that speak to your heart"
+  },
+  "affirmations": {
+    "title": "Affirmations",
+    "subtitle": "Bible-based affirmations for every area of life",
+    "intro": "Choose a category to receive a Bible-based affirmation tailored to your needs.",
+    "getAnother": "Get Another Affirmation",
+    "saved": "Affirmation saved to favorites",
+    "removed": "Affirmation removed from favorites",
+    "copied": "Affirmation copied to clipboard!",
+    "shared": "Affirmation shared successfully"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "subtitle": "Your saved content",
+    "letters": "Letters",
+    "affirmations": "Affirmations",
+    "noFavorites": "No favorites yet",
+    "noLetters": "No favorite letters yet",
+    "noAffirmations": "No favorite affirmations yet",
+    "startSaving": "Start saving your favorite content"
+  },
+  "language": {
+    "english": "English",
+    "telugu": "తెలుగు",
+    "selectLanguage": "Select Language"
+  }
+}
+
