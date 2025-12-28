@@ -57,153 +57,86 @@ Create gentle, reflective gratitude prompts such as:
 
 * "Today I am thankful for…"
 * "Where did I experience God's grace today?"
-* "What brought me peace today?"
-* "Who showed me kindness today, and how did it reflect God's love?"
-* "What moment today reminded me of God's faithfulness?"
+* "What blessing can I acknowledge right now?"
+* "How has God provided for me this week?"
+* "What relationship am I grateful for?"
+* "What moment of peace did I experience today?"
 
-**Guidelines:**
-* Prompts should encourage reflection, not guilt or pressure
-* Keep them open-ended and personal
-* Focus on God's presence and provision
-* Avoid materialistic or prosperity-focused language
+**Tone:** Warm, reflective, encouraging, not preachy
 
 ---
 
-## PART 3: NEW YEAR PROMISES (CHRISTIAN COMMITMENTS)
+## PART 3: FAITH COMMITMENTS (FORMERLY "NEW YEAR PROMISES")
 
-Generate **faith-based promises** (not resolutions) such as:
+Create faith-based commitments (not resolutions) with:
 
-* Trusting God with finances
-* Choosing peace over fear
-* Practicing forgiveness
-* Spending time in God's Word
-* Loving others as Christ loved
+* **Commitment statement** (clear, actionable)
+* **Supporting Bible verse** (1-2 verses)
+* **Why it matters** (brief explanation)
+* **How to practice** (practical steps)
 
-Each promise must include:
-
-1. **One short commitment sentence** (clear and actionable)
-2. **One supporting Bible verse** (with text and reference)
-3. **A brief reflection** (2–3 lines explaining the spiritual significance)
-
-**Format Example:**
-```
-Commitment: "I will trust God with my finances and seek His wisdom in all financial decisions."
-Verse: "And my God will meet all your needs according to the riches of his glory in Christ Jesus." (Philippians 4:19)
-Reflection: "God is my provider, and I can trust Him to meet my needs. I will be a good steward of what He has given me."
-```
+**Examples:**
+* "I commit to daily prayer and Scripture reading"
+* "I commit to showing love to my family"
+* "I commit to trusting God in difficult times"
 
 ---
 
-## PART 4: BIBLE-BASED POSITIVE AFFIRMATIONS
+## PART 4: BIBLE-BASED AFFIRMATIONS
 
-Create short affirmations rooted in scripture for the following categories:
+Create affirmations that:
 
-* Finance
-* Family
-* Relationships
-* Career
-* Studies
-* Exams
-* Health
-* Positivity
-* Marriage
-* Wedding
-
-### Each affirmation must:
-
-* Be **1–2 sentences only**
-* Clearly reflect biblical truth
-* Include a **verse reference**
-* Avoid "manifestation" or prosperity-gospel language
-* Use "I" statements that are grounded in Scripture
-
-### Format Example:
-```
-"I trust God to provide for my needs." (Philippians 4:19)
-```
-
-### Category-Specific Guidelines:
-
-**Finance:**
-* Focus on God as provider and good stewardship
+* Are rooted in Scripture
+* Address specific life areas (finance, health, relationships, etc.)
+* Include Bible verse references
+* Are positive but realistic
 * Avoid prosperity gospel language
-* Emphasize trust and contentment
 
-**Family:**
-* Emphasize love, honor, and building on God's foundation
-* Focus on patience, kindness, and forgiveness
-
-**Relationships:**
-* Base on Christ's example of love
-* Emphasize forgiveness and building others up
-
-**Career:**
-* Focus on working as unto the Lord
-* Emphasize integrity and using gifts for God's glory
-
-**Studies/Exams:**
-* Emphasize God's strength and peace
-* Focus on preparation and trust, not guaranteed outcomes
-
-**Health:**
-* Emphasize stewardship of the body as God's temple
-* Focus on God as healer and provider of wisdom
-
-**Positivity:**
-* Base on Philippians 4:8 and similar verses
-* Focus on joy in the Lord, not circumstances
-
-**Marriage/Wedding:**
-* Emphasize covenant, love, and God's presence
-* Focus on Christ's example of selfless love
+**Format:**
+* Affirmation statement
+* Supporting Bible verse
+* Brief explanation
 
 ---
 
-## OVERALL TONE & STYLE
+## Content Principles
 
-* **Minimal, calm, and devotional**
-* Modern but respectful Christian language
-* Suitable for a faith-based mobile app
-* Emotionally comforting, never preachy
-* Avoid overly formal or archaic language
-* Use inclusive, warm language that feels personal
+### ✅ DO:
+* Use Scripture as foundation
+* Be warm and encouraging
+* Acknowledge struggles
+* Offer hope through God's Word
+* Be inclusive and welcoming
+* Use simple, clear language
 
-The final content should feel like a **year-long spiritual companion**, not a motivational speech.
-
----
-
-## ✅ HOW TO USE THIS PROMPT
-
-* Generate app content (letters, affirmations, reflections)
-* Feed it into AI tools or no-code logic
-* Reuse it for updates, seasonal versions, or expansions
-* Keep theological & App Store safety intact
-* Share with content creators or AI services
-* Use as a system prompt for AI integration
+### ❌ DON'T:
+* Make prophetic claims
+* Guarantee outcomes
+* Use prosperity gospel language
+* Be preachy or judgmental
+* Promise specific results
+* Claim direct divine messages
 
 ---
 
-## 📝 Content Safety Checklist
+## Target Audience
 
-Before publishing any content, ensure:
-
-- [ ] No claims of prophecy or divine revelation
-- [ ] No guarantees of specific outcomes
-- [ ] All statements are grounded in Scripture
-- [ ] Tone is warm and non-judgmental
-- [ ] Language avoids prosperity gospel
-- [ ] Content is App Store compliant
-- [ ] Verses are accurately referenced
-- [ ] Content feels personal but not presumptuous
+* Christians seeking daily encouragement
+* People going through difficult times
+* Those wanting to grow in faith
+* Anyone seeking spiritual reflection
+* People who want Bible-based content
 
 ---
 
-## 🔄 Future Expansions
+## Monetization Notes
 
-This prompt can be adapted for:
-* Seasonal versions (Easter, Christmas, etc.)
-* Category-specific letters (Finance, Marriage, etc.)
-* Daily devotionals
-* Prayer prompts
-* Bible study guides
+* Content should be valuable enough for paid app
+* Can offer free daily content with premium features
+* Premium: More letters, advanced journaling, etc.
+* All content should feel worth paying for
+
+---
+
+**Use this prompt to generate all content for the Letter From God app.**
 
